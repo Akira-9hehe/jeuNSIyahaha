@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta charset="UTF-8">
+    <title>yahaha</title>
+    <link rel="stylesheet" href="style.css">
+	
+</head>
+<body>
+	<h1> yahaha </h1>
+	<p> score :  <span id= "score">0</span><div id="message"></div> </p> <!-- le div "message" permet d'afficher un message quand le joueur gagne ou perd -->
+
+
+    <!--  zone de jeu ci-dessous avec les 2 rectangles-->
+	<div id="zoneuh" > 
+		<div id = "red">🐔</div>
+		<div id = "blue">🦊</div>
+    </div>
+	
+	
+	<!--  zone de commande ci-dessous avec les 2 boutons-->
+	<div id="but_on"> 
+		<button id = "gauche">⬅️</button>
+		<button id = "droite">➡️</button>
+    </div>
+	
+	<button id="lv1">Lv1</button> <!-- chaque niveau a une vitesse différente -->
+	<button id="lv2">Lv2</button>
+	<button id="lv3">Lv3</button>
+	<br><br>
+	
+	
+	<!-- Musique -->
+	<div>un peu de musique ?</div> <br> <!-- il est possible de lancer 3 audios de musique avec l'attribut "controls" -->
+	<audio id="1" src="Anaxa Theme Music EXTENDED - The Sin of Pride (tnbee mix)  Honkai Star Rail.mp3" controls loop></audio>
+	<audio id="2" src="End of Me - Wanderer Scaramouche [amv-gmv].mp3" controls loop></audio>
+	<audio id="3" src="Polumnia Omnia (Scaramouche Boss Theme Phase 2) 原神 Genshin Impact.mp3" controls loop></audio>
+	<audio id="yahaha" src="yahaha.mp3"></audio> <!-- ces audios là se lancent uniquement en remplissant une condition (voir js) -->
+	<audio id="bruh" src="bruh.mp3"></audio>
+	<audio id="wow" src="wow.mp3"></audio>
+	<audio id="laugh" src="laugh.mp3"></audio>
+
+	<script src="script.js"></script>
+</body>
+</html>
